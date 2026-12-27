@@ -1,7 +1,7 @@
 /* Keeps the course on the device, so that it opens without internet. Written by tools/make-website.js.
    Other courses may live at the same address, so only caches named "advancedamharic-…" are touched. */
 "use strict";
-const SHELL = "advancedamharic-shell-721513be43", SOUNDS = "advancedamharic-sounds";
+const SHELL = "advancedamharic-shell-cd16e7fd31", SOUNDS = "advancedamharic-sounds";
 const FILES = ["index.html","styles.css","content/kit.js","content/lesson01.js","content/lesson02.js","content/lesson03.js","content/lesson04.js","content/lesson05.js","content/lesson06.js","content/lesson07.js","content/lesson08.js","pictures/art.js","pictures/base.js","pictures/panels.js","pictures/stories.js","pictures/words.js","content/first-course.js","content/dictionary.js","js/amharic.js","js/store.js","js/ui.js","js/exercises.js","js/flashcards.js","js/vocabtest.js","js/manual.js","audio/index.js","js/audio-key.js","js/speech.js","js/listen.js","js/chapter.js","app.js","webapp.js","fonts/NotoSansEthiopic-Regular.ttf","fonts/NotoSansEthiopic-Bold.ttf","fonts/OFL.txt","icons/icon-192.png","icons/icon-512.png","manifest.webmanifest","audio/packs.json"];
 const at = p => new URL(p, self.registration.scope).href;
 
